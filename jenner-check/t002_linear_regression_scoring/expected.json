@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-11-30T04:11:25.555836Z",
+  "_captured_run_id": "r_d800ce4cfc364492b7e45509ce4288ec",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SCORED has 9 observations and 5 variables.",
+    "NOTE: PROC PRINT completed: 9 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

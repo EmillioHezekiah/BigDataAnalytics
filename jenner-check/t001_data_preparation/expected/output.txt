@@ -1,0 +1,12 @@
+                                                   The Jenner System               04:11 Monday, November 30, 2026     1
+
+                                                  The MEANS Procedure
+
+                                                 Variable       N Miss
+                                                 ---------------------
+                                                 Quantity            0
+                                                 InvoiceDate         0
+                                                 UnitPrice           0
+                                                 CustomerID          1
+                                                 ---------------------
+

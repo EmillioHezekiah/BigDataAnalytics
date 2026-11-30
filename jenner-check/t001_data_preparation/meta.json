@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_preparation",
+  "source_file": "Emillio Hezekiah Lucas - 00000054742 Data Preparation.sas",
+  "source_blob_sha": "c858b98f69b0943f12a5e05bb8c34a5833b3a295",
+  "source_commit": "2db6c0e98fea982c7c0fabee776beccd88fe9e0f",
+  "notes": "Cleaning steps and PROC MEANS NMISS from the data-preparation script, run on 10 inline sample rows; the output path was made relative."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_linear_regression_scoring",
+  "source_file": "Emillio Hezekiah Lucas - 00000054742 Linear Regression.sas",
+  "source_blob_sha": "89964668d8dddd738644cf1b3ac85824b3f47971",
+  "source_commit": "2db6c0e98fea982c7c0fabee776beccd88fe9e0f",
+  "notes": "Generated linear-regression scoring code, unchanged, wrapped in a DATA step reading 9 inline sample rows."
+}
